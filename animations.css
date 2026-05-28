@@ -1,0 +1,149 @@
+/* --- FLUID KEYFRAME ANIMATIONS & PULSES --- */
+
+@keyframes float-slow {
+  0% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-20px) scale(1.05); }
+  100% { transform: translateY(10px) scale(0.95); }
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0); }
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+@keyframes pulse-ring {
+  0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(0, 229, 255, 0.5); }
+  70% { transform: scale(1.1); box-shadow: 0 0 0 8px rgba(0, 229, 255, 0); }
+  100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(0, 229, 255, 0); }
+}
+
+@keyframes pulse-glow {
+  0% { box-shadow: 0 0 15px rgba(0, 229, 255, 0.25); border-color: rgba(0, 229, 255, 0.3); }
+  100% { box-shadow: 0 0 35px rgba(0, 229, 255, 0.6); border-color: var(--accent-cyan); }
+}
+
+@keyframes pulse-glow-red {
+  0% { box-shadow: 0 0 20px rgba(0, 229, 255, 0.25); border-color: rgba(0, 229, 255, 0.4); }
+  100% { box-shadow: 0 0 45px rgba(0, 229, 255, 0.7); border-color: var(--accent-cyan); }
+}
+
+@keyframes pulse-glow-purple {
+  0% { box-shadow: 0 0 8px rgba(139, 92, 246, 0.1); border-color: rgba(139, 92, 246, 0.2); }
+  100% { box-shadow: 0 0 15px rgba(139, 92, 246, 0.3); border-color: var(--accent-purple); }
+}
+
+@keyframes rotate-clock {
+  100% { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+@keyframes scroll-wheel-anim {
+  0% { opacity: 1; top: 4px; }
+  50% { opacity: 0.3; top: 16px; }
+  100% { opacity: 0; top: 16px; }
+}
+
+@keyframes scan-vertical {
+  0% { top: 0; }
+  50% { top: 100%; }
+  100% { top: 0; }
+}
+
+@keyframes log-slide-in {
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes particle-flow-anim {
+  0% { left: 0%; opacity: 0; }
+  5% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { left: 100%; opacity: 0; }
+}
+
+@keyframes flash-purple-glow {
+  0% { border-color: var(--accent-cyan); box-shadow: 0 0 25px var(--accent-cyan); }
+  50% { border-color: var(--accent-purple); box-shadow: 0 0 30px var(--accent-purple); }
+  100% { border-color: var(--border-color); box-shadow: 0 8px 25px rgba(0,0,0,0.5); }
+}
+
+@keyframes toast-slide-in {
+  100% { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes equalizer-pulse {
+  0% { height: 6px; background-color: var(--accent-cyan); }
+  50% { height: 35px; background-color: var(--accent-purple); }
+  100% { height: 12px; background-color: var(--accent-blue); }
+}
+
+
+/* --- ANIMATION CLASS ATTACHMENTS --- */
+
+.animate-float-slow {
+  animation: float-slow 6s infinite ease-in-out;
+}
+
+.animate-float {
+  animation: float 3s infinite ease-in-out;
+}
+
+.animate-blink {
+  animation: blink 1s step-end infinite;
+}
+
+.image-scanner-line {
+  animation: scan-vertical 5s infinite linear;
+}
+
+.scroll-wheel {
+  animation: scroll-wheel-anim 1.8s infinite ease-in-out;
+}
+
+.orbit-core-node {
+  animation: pulse-glow-red 3s infinite alternate;
+}
+
+.smart-time-badge {
+  animation: pulse-glow-purple 3s infinite alternate;
+}
+
+.diag-node.flash {
+  animation: flash-purple-glow 1.2s forwards;
+}
+
+/* Equalizer Bars animations delay offsets */
+.voice-wave-bar {
+  animation-duration: 1.2s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-in-out;
+  animation-direction: alternate;
+  animation-play-state: paused;
+}
+
+.voice-mic-box.listening ~ .voice-waves-container .voice-wave-bar {
+  animation-name: equalizer-pulse;
+  animation-play-state: running;
+}
+
+.voice-waves-container .voice-wave-bar:nth-child(1) { animation-delay: 0.1s; }
+.voice-waves-container .voice-wave-bar:nth-child(2) { animation-delay: 0.3s; }
+.voice-waves-container .voice-wave-bar:nth-child(3) { animation-delay: 0.5s; }
+.voice-waves-container .voice-wave-bar:nth-child(4) { animation-delay: 0.2s; }
+.voice-waves-container .voice-wave-bar:nth-child(5) { animation-delay: 0.4s; }
+.voice-waves-container .voice-wave-bar:nth-child(6) { animation-delay: 0.6s; }
+.voice-waves-container .voice-wave-bar:nth-child(7) { animation-delay: 0.1s; }
+
+/* ============================================================
+   SKILL SECTION — SCROLL REVEAL SYSTEM
+   ============================================================ */
+
+/* --- Keyframes --- */

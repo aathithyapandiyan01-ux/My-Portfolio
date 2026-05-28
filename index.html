@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AATHITHYA — DIGITAL ENGINEER EXPERIENCE</title>
+  <meta name="description" content="Cinematic System Engineer Portfolio of Aathithya. Discover robust full-stack Java solutions, system architectures, and premium digital interfaces.">
+  <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="responsive.css">
+<link rel="stylesheet" href="animations.css">
+</head>
+<body class="cinematic-theme">
+  <!-- Cinematic Background Layers -->
+  <div class="noise-overlay"></div>
+  <div class="grid-background"></div>
+  <div class="stars-overlay">
+    <canvas id="canvas-stars"></canvas>
+  </div>
+  <div class="ambient-glows">
+    <div class="glow-blob glow-cyan"></div>
+    <div class="glow-blob glow-purple"></div>
+    <div class="glow-blob glow-blue"></div>
+  </div>
+  <!-- Header / Nav -->
+  <header>
+    <div class="container nav-bar">
+      <a href="#home" class="logo" id="header-logo-container">
+        <span class="gradient-text">AATHITHYA PANDIYAN</span><span class="accent-dot"></span>
+      </a>
+      
+      <nav class="nav-links">
+  <a href="#home" class="nav-link active">Home</a>
+  <a href="#about" class="nav-link">About</a>
+  <a href="#skills" class="nav-link">Skills</a>
+  <a href="#projects" class="nav-link">Projects</a>
+  <a href="#timeline" class="nav-link">Journey</a>
+  <a href="#achievements" class="nav-link">Achievements</a>
+  <a href="#contact" class="nav-link">Contact</a>
+</nav>
+      <div class="nav-actions">
+        
+        <!-- Customizer Panel Trigger (Hidden Shortcut Enabled) -->
+        <button class="btn-customizer-trigger" id="customizer-open-btn" style="display: none;">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.1a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg>
+          Core Engine
+        </button>
+      </div>
+    </div>
+  </header>
+  <!-- 1. HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="cyber-badge">
+          <span class="ping-dot"></span>
+          <span class="badge-text" id="hero-subtitle-el"> JAVA FULL STACK DEVELOPER </span>
+        </div>
+        <h1 class="hero-title">
+          Aathithya Pandiyan <span class="accent-title"></span><br>
+          <span class="gradient-text text-highlight" id="hero-name-el">Java Full Stack Developer</span>
+        </h1>
+        <div class="typing-box">
+          <span class="typing-prompt">- </span>
+          <span class="typing-container"><span id="typed-text-el"></span><span class="typewriter-cursor"></span></span>
+        </div>
+        <p class="hero-description" id="hero-desc-el">
+          I build high-concurrency Java backends, optimized MySQL relational database layers, and responsive web dashboards. Fusing bioinformatics data precision with strategic MBA business execution.
+        </p>
+        
+        <!-- Recruiter Premium Command Hub -->
+        <div class="recruiter-command-hub glass-card">
+          <div class="recruiter-hub-header">
+            <span class="hub-icon">⚡</span>
+            <span class="hub-title">RECRUITER CONNECT MODULE</span>
+            <span class="hub-status-light">READY</span>
+          </div>
+          <div class="recruiter-hub-actions">
+            <a href="mailto:aathithyapandiyan01@gmail.com?subject=Full%20Stack%20Java%20Developer%20Inquiry" class="btn btn-primary btn-glow magnetic-btn" id="hero-cta-hire">
+              <span>Hire Me</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+            </a>
+<a href="resume/Aathithya_Resume.pdf"
+   download
+   class="btn btn-secondary magnetic-btn">              <span>Get Resume</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+            </a>
+            <a href="#projects" class="btn btn-tertiary-hud magnetic-btn" id="hero-cta-projects">
+              <span>Live Systems</span>
+            </a>
+            <div class="hub-divider"></div>
+            <div class="hub-social-group">
+              <a href="https://github.com/aathithyapandiyan01-ux" target="_blank" class="hub-social-btn" title="GitHub Portfolio">🐙</a>
+              <a href="https://linkedin.com/in/aathithyapandiyan" target="_blank" class="hub-social-btn" title="LinkedIn Profile">🌐</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- HERO VIDEO -->
+<div class="hero-video-container">
+  <video autoplay muted loop playsinline class="hero-video">
+    <source src="assets/video/pixar.webm" type="video/webm">
+  </video>
+</div>
+    
+    <div class="scroll-guidance">
+      
+        <span class="scroll-wheel"></span>
+      </div>
+    </div>
+  </section>
+  <!-- 2. IDENTITY (ABOUT ME) SECTION -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"> PROFILE</span>
+        <h2 class="section-title">  Identity</h2>
+      </div>
+      <div class="about-grid">
+        <!-- Profile Image with Interactive Cyber Frame -->
+        <div class="about-image-wrapper">
+          <div class="cyber-frame-corner top-left"></div>
+          <div class="cyber-frame-corner top-right"></div>
+          <div class="cyber-frame-corner bottom-left"></div>
+          <div class="cyber-frame-corner bottom-right"></div>
+          
+          <div class="about-image-card">
+            <img src="assets/images/avatar.png" alt="Aathithya Pandiyan K Full-body suit" class="about-image" id="hero-img-el" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22450%22 viewBox=%220 0 100 150%22><rect width=%22100%22 height=%22150%22 fill=%22%230b0b0b%22/><circle cx=%2250%22 cy=%2250%22 r=%2225%22 fill=%22%23ff1e1e%22 opacity=%220.2%22/><text x=%2250%22 y=%2290%22 fill=%22%23ff1e1e%22 font-size=%228%22 text-anchor=%22middle%22 font-family=%22sans-serif%22>AATHITHYA</text></svg>'">
+            <div class="image-scanner-line"></div>
+            <div class="avatar-hud-overlay">
+              <span class="hud-item hud-name">AATHITHYA PANDIYAN</span>
+              <span class="hud-item hud-os">CLASS: JAVA_DEVELOPER</span>
+              <span class="hud-item hud-locale">LOC: IN_MADURAI</span>
+            </div>
+          </div>
+          
+          <!-- Quick toggles for recruiter to view headshot vs suit -->
+          <div class="profile-mode-selector">
+            <button class="profile-mode-btn active" data-img="suit">EXECUTIVE CORE</button>
+            <button class="profile-mode-btn" data-img="headshot">SYSTEM PORTRAIT</button>
+          </div>
+        </div>
+        <div class="about-content">
+          <div class="glass-card profile-narrative-card">
+            <h3 class="profile-subtitle">Professional Synthesis</h3>
+            <p class="profile-paragraph" id="about-bio-el">
+              A high-performing Java Developer specializing in relational databases, modular OOP architectures, and algorithmic problem-solving. Fusing biological research-level data analytics with an MBA leadership mindset to deliver production-ready enterprise systems.
+            </p>
+            
+            <h3 class="profile-subtitle" style="margin-top: 1.5rem;">Fusing Engineering Execution with Business Leadership</h3>
+            <p class="profile-paragraph">
+              Currently pursuing an MBA to bridge pure backend engineering with business operations and client-facing communication. My microbiology background brings a meticulous, scientific approach to handling database integrity, concurrent transaction processing, and system optimization.
+            </p>
+            
+            <div class="philosophy-box">
+              <span class="philosophy-title">CORE PHILOSOPHY:</span>
+              <div class="philosophy-points">
+                <div class="philosophy-point">
+                  <span class="point-number">01</span>
+                  <div class="point-text">
+                    <strong>Clean Architecture</strong>
+                    <p>Strict separation of concerns, modular OOP design, and thread-safe class logic.</p>
+                  </div>
+                </div>
+                <div class="philosophy-point">
+                  <span class="point-number">02</span>
+                  <div class="point-text">
+                    <strong>Relational Integrity</strong>
+                    <p>Highly optimized tables, schema designs, indexes, and ACID compliance constraints.</p>
+                  </div>
+                </div>
+                <div class="philosophy-point">
+                  <span class="point-number">03</span>
+                  <div class="point-text">
+                    <strong>Strategic Thinking</strong>
+                    <p>Integrating technical system design with business ROI, operational efficiency, and team growth.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- 3. INTERACTIVE SKILL ECOSYSTEM -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">TECHNOLOGY COMPILATION MATRICES</span>
+        <h2 class="section-title">Interactive Skills Ecosystem</h2>
+      </div>
+    </div>
+
+    <!-- Horizontal scroll scene (full-width, outside container) -->
+    <div class="skills-scroll-scene" id="skills-scroll-scene">
+      <div class="skills-scroll-sticky" id="skills-scroll-sticky">
+
+        <!-- Progress + hint HUD (fixed inside sticky) -->
+        <div class="container" style="margin-bottom:1rem;">
+          <div style="display:flex;align-items:center;gap:1rem;">
+            <span class="skill-panel-counter" id="skills-panel-label">01 / 08</span>
+            <div class="skills-track-progress">
+              <div class="skills-track-progress-fill" id="skills-track-fill" style="width:12%;"></div>
+            </div>
+          </div>
+          <div class="skills-scroll-hint" style="margin-top:0.5rem;">
+            <span>SCROLL TO EXPLORE</span>
+            <span class="arrow">›› ›› ››</span>
+          </div>
+        </div>
+
+        <!-- Moving horizontal track -->
+        <div class="skills-h-track" id="skills-h-track">
+          <!-- Panels injected by JS -->
+        </div>
+
+      </div>
+    </div>
+  </section>
+  
+  <!-- 5. FEATURED SYSTEMS (PROJECTS) SECTION -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">ENTERPRISE SYSTEM ARTIFACTS</span>
+        <h2 class="section-title">Featured Production Applications</h2>
+      </div>
+      <div class="projects-grid" id="projects-container">
+        <!-- Replaced dynamically with extremely detailed system designs in app.js -->
+      </div>
+    </div>
+  </section>
+  
+  <!-- 7. EXPERIENCE TIMELINE SECTION -->
+  <section class="timeline-section" id="timeline">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"> GROWTH VECTORS</span>
+        <h2 class="section-title">The Development Path</h2>
+      </div>
+      <div class="experience-timeline">
+        <div class="timeline-glow-path">
+          <div class="timeline-glow-fill" id="timeline-glow-fill"></div>
+        </div>
+        
+        <!-- Timeline items -->
+        <div class="timeline-wrapper">
+          
+          <div class="timeline-node-card left" id="time-node-1">
+            <div class="timeline-node-dot"></div>
+            <span class="timeline-date">2025 — PRESENT</span>
+            <div class="glass-card timeline-node-content">
+              <h3>Java Full Stack Development Core</h3>
+              <p class="timeline-org">Magizhchi Tech Academy, Madurai</p>
+              <p class="timeline-desc">Focussing on complete back-end stacks. Developed desktop and web prototypes using Core Java, Spring Boot, MySQL, and JDBC modules with a focus on enterprise architecture patterns.</p>
+            </div>
+          </div>
+          <div class="timeline-node-card right" id="time-node-2">
+            <div class="timeline-node-dot"></div>
+            <span class="timeline-date">2025 — PRESENT</span>
+            <div class="glass-card timeline-node-content">
+              <h3>MBA (Master of Business Administration)</h3>
+              <p class="timeline-org">The American College, Madurai</p>
+              <p class="timeline-desc">Specializing in operations, strategy, and people leadership. Enhancing backend technical design with deep workflow management skills, client relations, and strategic project roadmaps.</p>
+            </div>
+          </div>
+          <div class="timeline-node-card left" id="time-node-3">
+            <div class="timeline-node-dot"></div>
+            <span class="timeline-date">2023 — 2025</span>
+            <div class="glass-card timeline-node-content">
+              <h3>M.Sc in Microbiology (73.7%)</h3>
+              <p class="timeline-org">The American College, Madurai</p>
+              <p class="timeline-desc">Acquired a rigorous database management foundation through scientific bioinformatics, bio-computing, academic thesis writing, and deep research methodologies.</p>
+            </div>
+          </div>
+          <div class="timeline-node-card right" id="time-node-4">
+            <div class="timeline-node-dot"></div>
+            <span class="timeline-date">2020 — 2023</span>
+            <div class="glass-card timeline-node-content">
+              <h3>B.Sc in Microbiology (76.16%)</h3>
+              <p class="timeline-org">The American College, Madurai</p>
+              <p class="timeline-desc">Coordinated campus activities as the Department Secretary, built team frameworks, and refined systematic analytical deduction capabilities.</p>
+            </div>
+          </div>
+          <div class="timeline-node-card left" id="time-node-5">
+            <div class="timeline-node-dot"></div>
+            <span class="timeline-date">2017 — 2020</span>
+            <div class="glass-card timeline-node-content">
+              <h3>High School Academy (SSLC: 94.6% · HSC: 72.6%)</h3>
+              <p class="timeline-org">Annamalaiyar Matric HSS, Bio-Maths</p>
+              <p class="timeline-desc">Built initial fundamental mathematical concepts, logical methodologies, and structural analysis principles.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- 8. ACHIEVEMENTS & CERTIFICATIONS SECTION -->
+  <section class="achievements" id="achievements">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"></span>
+        <h2 class="section-title">Achievements & Leadership</h2>
+      </div>
+      <div class="achievements-grid">
+        <!-- Card 1 -->
+        <div class="glass-card hologram-card">
+          <div class="hologram-grid-lines"></div>
+          <span class="ach-icon"><img src="assets/images/icons/trophy48 (1).png" alt="Trophy"></span>
+          <span class="ach-date">2025</span>
+          <h3>Winner — District Youth Parliament</h3>
+          <p class="ach-org">Central Government of India</p>
+          <p class="ach-desc">Recognized for national logic construction, public policy debate, and systematic speech coordination at a state scale.</p>
+        </div>
+        <!-- Card 2 -->
+        <div class="glass-card hologram-card">
+          <div class="hologram-grid-lines"></div>
+          <span class="ach-icon"><img src="assets/images/icons/medals.png" alt="Medal"></span>
+          <span class="ach-date">2025</span>
+          <h3>1st Prize — Essay & Kavithai writing</h3>
+          <p class="ach-org">Forest Dept., Tamil Nadu & American College</p>
+          <p class="ach-desc">Won first prize in essay crafting from Tamil Nadu Forest Department and Poetry (Kavithai) from The American College.</p>
+        </div>
+        <!-- Card 3 -->
+        <div class="glass-card hologram-card">
+          <div class="hologram-grid-lines"></div>
+          <span class="ach-icon"><img src="assets/images/icons/leader.png" alt="Leader"></span>
+          <span class="ach-date">2022 & 2025</span>
+          <h3>Department Secretary</h3>
+          <p class="ach-org">Department of Microbiology, American College</p>
+          <p class="ach-desc">Coordinated complete student activities, organized state-level events, and bridged communication between students and faculty.</p>
+        </div>
+        <!-- Card 4 -->
+        <div class="glass-card hologram-card">
+          <div class="hologram-grid-lines"></div>
+          <span class="ach-icon"><img src="assets/images/icons/editorial.png" alt="Newspaper"></span>
+          <span class="ach-date">2023</span>
+          <h3>Editorial Medal & Board Member</h3>
+          <p class="ach-org">SRM Institute (Online) & Departmental Publication</p>
+          <p class="ach-desc">Handled online publication reviews, content planning, and earned the Editorial Medal for literary publishing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- 10. AI SUITE: CHATBOT, RESUME ANALYZER & PROJECT RECOMMENDER -->
+  <section class="ai-suite" id="ai-suite-panel">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">CLIENT-SIDE COGNITIVE INTERACTIVE MATRIX</span>
+        <h2 class="section-title">The  AI Suite</h2>
+      </div>
+      <div class="ai-suite-grid">
+        <!-- AI Chatbot Glass Panel -->
+        <div class="glass-card ai-chat-panel">
+          <div class="ai-header">
+            <div class="ai-title-row">
+              <span class="ai-spark">✨</span>
+              <h3>System AI Chat</h3>
+            </div>
+            <span class="ai-status">CONNECTED</span>
+          </div>
+          
+          <div class="ai-chat-body" id="ai-chat-messages">
+            <div class="chat-bubble bot">
+              <span class="sender-avatar"><img src="assets/images/icons/robot.png" alt="AI"></span>
+              <div class="bubble-content">
+                <p>Hello! I am Aathithya's Digital Assistant. Ask me anything about his technical stack, biology background, current MBA, projects, or achievements!</p>
+              </div>
+            </div>
+          </div>
+          <div class="ai-preset-queries">
+            <button class="preset-btn" data-query="Explain skills">Explain Skills</button>
+            <button class="preset-btn" data-query="Why Microbiology to Java?">Bio to Code?</button>
+            <button class="preset-btn" data-query="Show project info">Show Projects</button>
+            <button class="preset-btn" data-query="Contact Aathithya">Get Email</button>
+          </div>
+          <div class="ai-chat-input-row">
+            <input type="text" id="ai-chat-user-input" placeholder="Query the copilot...">
+            <button class="btn btn-primary" id="btn-send-ai-msg" style="padding: 0.5rem 1rem;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+            </button>
+          </div>
+          
+          <!-- Voice Assistant Emulator -->
+          <div class="voice-assistant-ui">
+            <div class="voice-mic-box" id="voice-mic-box" title="Click to simulate voice input">
+              🎙️
+            </div>
+            <div class="voice-waves-container">
+              <div class="voice-wave-bar"></div>
+              <div class="voice-wave-bar"></div>
+              <div class="voice-wave-bar"></div>
+              <div class="voice-wave-bar"></div>
+              <div class="voice-wave-bar"></div>
+              <div class="voice-wave-bar"></div>
+              <div class="voice-wave-bar"></div>
+            </div>
+            <div class="voice-status-text" id="voice-status-text">MIC DISCONNECTED. STANDBY.</div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+  <!-- 11. CONNECT (CONTACT) SECTION -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">ESTABLISH PORT CONNECTION</span>
+        <h2 class="section-title">Query the Developer</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="glass-card contact-info">
+          <div class="cyber-frame-corner top-left"></div>
+          <div class="cyber-frame-corner bottom-right"></div>
+          
+          <div class="contact-card">
+            <div class="contact-icon-box"><img src="assets/images/icons/locations.png" alt="Location"></div>
+            <div class="contact-text-box">
+              <h3>Location</h3>
+              <p id="contact-location-el">Madurai, Tamil Nadu, India</p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon-box"><img src="assets/images/icons/mail.png" alt="Email"></div>
+            <div class="contact-text-box">
+              <h3>Secure Mail</h3>
+              <a href="mailto:aathithyapandiyan01@gmail.com" id="contact-email-el" class="glow-link">aathithyapandiyan01@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon-box"><img src="assets/images/icons/phone.png" alt="Phone"></div>
+            <div class="contact-text-box">
+              <h3>Contact Port</h3>
+              <p>+91 63791 41371</p>
+            </div>
+          </div>
+          <div class="social-channels">
+            <h3>Repository & Networking Nodes</h3>
+            <div class="social-links-grid" id="social-links-container">
+              <!-- Dynamic links injected via JS -->
+            </div>
+          </div>
+        </div>
+        <!-- Animated interactive contact form -->
+        <div class="glass-card">
+          <form class="contact-form" id="contact-form-el">
+            <div class="form-group">
+              <input type="text" id="form-name" class="form-input" placeholder="Your Designation/Name" required>
+              <label for="form-name" class="form-label">Name / Designation</label>
+            </div>
+            
+            <div class="form-group">
+              <input type="email" id="form-email" class="form-input" placeholder="Number" required>
+              <label for="form-email" class="form-label">Contact </label>
+            </div>
+            
+            <div class="form-group">
+              <textarea id="form-message" class="form-input" placeholder="Message Payload" required></textarea>
+              <label for="form-message" class="form-label">Message Payload</label>
+            </div>
+            <a 
+  href="https://wa.me/916379141371?text=Hello%20Aathithya,%20I%20visited%20your%20portfolio"
+  target="_blank"
+  class="btn btn-primary btn-glow"
+  style="width: 100%; justify-content: center; display: flex; align-items: center; text-decoration: none;"
+>
+  <span>Chat on WhatsApp</span>
+</a>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- 12. FUTURISTIC FOOTER -->
+  <footer>
+    <div class="container footer-content">
+      <div class="footer-glow-line"></div>
+      
+      <div class="footer-brand-row">
+        <div class="footer-logo">
+          <span class="gradient-text font-outfit">AATHITHYA  PANDIYAN K</span><span class="text-cyan">_</span>
+        </div>
+        <p class="footer-tagline">Architecting robust scale business backends, structured database integrations, and elite interactive system portfolios.</p>
+      </div>
+      
+     
+     
+    </div>
+  </footer>
+  <!-- Drawer customizer is fully supported if accessed via core shortcut -->
+  <div class="sidebar-overlay" id="sidebar-overlay-el"></div>
+  <div class="customizer-panel" id="customizer-panel-el">
+    <div class="customizer-header">
+      <h2>Core Portfolio Customizer</h2>
+      <button class="customizer-close" id="customizer-close-btn">&times;</button>
+    </div>
+    <div class="customizer-body">
+      <!-- Hidden personalization form -->
+      <div class="customizer-item">
+        <label for="input-name">Full Name</label>
+        <input type="text" id="input-name" class="customizer-input" value="Aathithya Pandiyan">
+      </div>
+      <div class="customizer-item">
+        <label for="input-role">Profession / Tagline</label>
+        <input type="text" id="input-role" class="customizer-input" value="Java Full Stack Developer">
+      </div>
+      <div class="customizer-item">
+        <label for="input-bio">Bio</label>
+        <textarea id="input-bio" class="customizer-textarea"></textarea>
+      </div>
+      <div class="customizer-item">
+        <label for="input-email">Email Address</label>
+        <input type="email" id="input-email" class="customizer-input">
+      </div>
+      <div class="customizer-item">
+        <label for="input-location">Location</label>
+        <input type="text" id="input-location" class="customizer-input">
+      </div>
+      <div class="customizer-item">
+        <label>Personalization details saved inside browser cache.</label>
+      </div>
+    </div>
+  </div>
+  <!-- Toast Notification System -->
+  <div class="toast-container" id="toast-container-el"></div>
+  <!-- Scripts -->
+  <script src="particle.js"></script>
+<script src="terminal.js"></script>
+<script src="animations.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
